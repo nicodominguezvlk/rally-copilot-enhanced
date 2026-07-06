@@ -1,6 +1,6 @@
-# Rally Copilot (Refactored & Enhanced Fork)
+# Rally Copilot Enhanced
 
-This is an enhanced and modularized fork of **Rally Copilot** for Assetto Corsa. It features an overhauled auto-generation engine, an expanded professional pacenote library, a granular turn-grade system, and a modernized, color-coded UI.
+This is an enhanced and modularized fork of **Rally Copilot** for Assetto Corsa. It features an overhauled auto-generation engine, an expanded professional pacenote library, a granular turn-grade system, and a color-coded UI.
 
 ## Key Enhancements
 
