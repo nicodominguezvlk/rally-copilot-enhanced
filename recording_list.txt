@@ -1,0 +1,144 @@
+Rally Copilot - Voice Recording Checklist
+---------------------------------------
+Below is the complete list of all the notes you need to record. You can read them sequentially. 
+Make sure to leave a 1-2 second pause between each phrase so you can easily split them later!
+
+## General / Helpers
+[ ] And
+[ ] On
+
+## Left Turns
+[ ] Flat left
+[ ] Six left plus
+[ ] Six left
+[ ] Six left minus
+[ ] Five left plus
+[ ] Five left
+[ ] Five left minus
+[ ] Four left plus
+[ ] Four left
+[ ] Four left minus
+[ ] Three left plus
+[ ] Three left
+[ ] Three left minus
+[ ] Two left plus
+[ ] Two left
+[ ] Two left minus
+[ ] One left plus
+[ ] One left
+[ ] One left minus
+[ ] Open hairpin left
+[ ] Hairpin left
+[ ] Closed hairpin left
+[ ] Very closed hairpin left
+
+## Right Turns
+[ ] Flat right
+[ ] Six right plus
+[ ] Six right
+[ ] Six right minus
+[ ] Five right plus
+[ ] Five right
+[ ] Five right minus
+[ ] Four right plus
+[ ] Four right
+[ ] Four right minus
+[ ] Three right plus
+[ ] Three right
+[ ] Three right minus
+[ ] Two right plus
+[ ] Two right
+[ ] Two right minus
+[ ] One right plus
+[ ] One right
+[ ] One right minus
+[ ] Open hairpin right
+[ ] Hairpin right
+[ ] Closed hairpin right
+[ ] Very closed hairpin right
+
+## Distances (Straights)
+[ ] 20
+[ ] 30
+[ ] 40
+[ ] 50
+[ ] 70
+[ ] 100
+[ ] 200
+[ ] 300
+[ ] 400
+[ ] 500
+
+## Hints & Descriptions
+[ ] Cut
+[ ] Dont cut
+[ ] Slow
+[ ] Care
+[ ] Short
+[ ] Long
+[ ] Very long
+[ ] Very very long
+[ ] Tightens
+[ ] Opens
+[ ] Over
+[ ] Line
+[ ] Tidy
+[ ] Ruts
+[ ] Keep in
+[ ] Keep out
+[ ] Keep left
+[ ] Keep right
+[ ] Keep middle
+[ ] Into
+[ ] And immediate
+[ ] Tightens into
+[ ] Opens and tightens into
+[ ] Continues
+[ ] Bad camber
+[ ] Deceptive
+[ ] Downhill
+[ ] Unseen
+[ ] Early
+[ ] Late
+[ ] Maybe
+
+## Physical Hazards / Miscellaneous
+[ ] Big jump
+[ ] Jump
+[ ] Crest
+[ ] Bumps
+[ ] Narrows
+[ ] Bridge
+[ ] Closed chicane, right entry
+[ ] Closed chicane, left entry
+[ ] Chicane, right entry
+[ ] Chicane, left entry
+[ ] Fast chicane, right entry
+[ ] Fast chicane, left entry
+[ ] Long chicane, right entry
+[ ] Long chicane, left entry
+[ ] Water splash
+[ ] Dip
+[ ] Break
+[ ] Obstacle outside
+[ ] Obstacle inside
+[ ] Caution
+[ ] Double caution
+[ ] Triple caution
+
+## Surfaces
+[ ] Tarmac
+[ ] Gravel
+[ ] Sand
+[ ] Asphalt
+[ ] Mud
+[ ] Rough
+[ ] Slippery
+
+## Extras
+[ ] Finish
+[ ] Get ready…
+[ ] Three…
+[ ] Two…
+[ ] One…
+[ ] Go!

@@ -1,0 +1,122 @@
+left/flat, , NicoEnhanced0.1.0.mp3, 1.846548320616, 2.3770000934601
+left/six plus, , NicoEnhanced0.1.0.mp3, 2.678326843416, 3.4250001907349
+left/six, , NicoEnhanced0.1.0.mp3, 3.734685567372, 4.1909999847412
+left/six minus, , NicoEnhanced0.1.0.mp3, 4.583099660628, 5.2400002479553
+left/five plus, , NicoEnhanced0.1.0.mp3, 5.73927180732, 6.2700004577637
+left/five, , NicoEnhanced0.1.0.mp3, 6.770677175592, 7.2100005149841
+left/five minus, , NicoEnhanced0.1.0.mp3, 7.644044624532, 8.3500003814697
+left/four plus, , NicoEnhanced0.1.0.mp3, 8.808534556452, 9.3810005187988
+left/four, , NicoEnhanced0.1.0.mp3, 9.873211065636, 10.362000465393
+left/four minus, , NicoEnhanced0.1.0.mp3, 10.804803011172, 11.520000457764
+left/three plus, , NicoEnhanced0.1.0.mp3, 12.035835224916, 12.683000564575
+left/three, , NicoEnhanced0.1.0.mp3, 13.125465089784, 13.656001091003
+left/three minus, , NicoEnhanced0.1.0.mp3, 14.048739250092, 14.788001060486
+left/two plus, , NicoEnhanced0.1.0.mp3, 15.30472481952, 16.010000228882
+left/two, , NicoEnhanced0.1.0.mp3, 16.394354684388, 16.875
+left/two minus, , NicoEnhanced0.1.0.mp3, 17.317628844696, 17.998001098633
+left/one plus, , NicoEnhanced0.1.0.mp3, 18.532025487984, 19.171001434326
+left/one, , NicoEnhanced0.1.0.mp3, 19.62997313808, 19.99400138855
+left/one minus, , NicoEnhanced0.1.0.mp3, 20.603154009756, 21.433000564575
+left/open hairpin, , NicoEnhanced0.1.0.mp3, 21.909046290552, 22.631000518799
+left/hairpin, , NicoEnhanced0.1.0.mp3, 23.173349645208, 23.762001037598
+left/closed hairpin, , NicoEnhanced0.1.0.mp3, 24.396064073724, 25.360000610352
+left/very closed hairpin, , NicoEnhanced0.1.0.mp3, 25.843358703396, 27.056001663208
+right/flat, , NicoEnhanced0.1.0.mp3, 27.814673802432, 28.337001800537
+right/six plus, , NicoEnhanced0.1.0.mp3, 28.796172459336, 29.493001937866
+right/six, , NicoEnhanced0.1.0.mp3, 30.002251317396, 30.492000579834
+right/six minus, , NicoEnhanced0.1.0.mp3, 30.992067759528, 31.740001678467
+right/five plus, , NicoEnhanced0.1.0.mp3, 32.281324469868, 32.944999694824
+right/five, , NicoEnhanced0.1.0.mp3, 33.570581180208, 34.060001373291
+right/five minus, , NicoEnhanced0.1.0.mp3, 34.660211045076, 35.391002655029
+right/four plus, , NicoEnhanced0.1.0.mp3, 35.999374466784, 36.855003356934
+right/four, , NicoEnhanced0.1.0.mp3, 37.321902318036, 37.929000854492
+right/four minus, , NicoEnhanced0.1.0.mp3, 38.403214397676, 39.21000289917
+right/three plus, , NicoEnhanced0.1.0.mp3, 39.67583553756, 40.523002624512
+right/three, , NicoEnhanced0.1.0.mp3, 41.014998959268, 41.41300201416
+right/three minus, , NicoEnhanced0.1.0.mp3, 42.013133186628, 42.802001953125
+right/two plus, , NicoEnhanced0.1.0.mp3, 43.41883889016, 44.11600112915
+right/two, , NicoEnhanced0.1.0.mp3, 44.691460030044, 45.122001647949
+right/two minus, , NicoEnhanced0.1.0.mp3, 46.055576807436, 46.744003295898
+right/one plus, , NicoEnhanced0.1.0.mp3, 47.4113757996, 48.110000610352
+right/one, , NicoEnhanced0.1.0.mp3, 48.57586573152, 49.141002655029
+right/one minus, , NicoEnhanced0.1.0.mp3, 49.673813381616, 50.454002380371
+right/open hairpin, , NicoEnhanced0.1.0.mp3, 50.788396602168, 51.743003845215
+right/hairpin, , NicoEnhanced0.1.0.mp3, 52.011111030684, 52.725002288818
+right/closed hairpin, , NicoEnhanced0.1.0.mp3, 53.0258808285, 53.999004364014
+right/very closed hairpin, , NicoEnhanced0.1.0.mp3, 54.298501968384, 55.529003143311
+straight/20 m, , NicoEnhanced0.1.0.mp3, 55.928787873072, 56.393001556396
+straight/30 m, , NicoEnhanced0.1.0.mp3, 56.793837536784, 57.209003448486
+straight/40 m, , NicoEnhanced0.1.0.mp3, 57.68384055618, 58.099002838135
+straight/50 m, , NicoEnhanced0.1.0.mp3, 58.532254649436, 58.948001861572
+straight/70 m, , NicoEnhanced0.1.0.mp3, 59.289173105184, 59.829002380371
+straight/100 m, , NicoEnhanced0.1.0.mp3, 60.187493909808, 60.743003845215
+straight/200 m, , NicoEnhanced0.1.0.mp3, 61.102450284888, 61.633003234863
+straight/300 m, , NicoEnhanced0.1.0.mp3, 62.017406659968, 62.565002441406
+straight/400 m, , NicoEnhanced0.1.0.mp3, 62.990587531644, 63.513004302979
+straight/500 m, , NicoEnhanced0.1.0.mp3, 63.855637195356, 64.361999511719
+hints/cut, , NicoEnhanced0.1.0.mp3, 64.83713585226, 65.078002929688
+hints/do not cut, , NicoEnhanced0.1.0.mp3, 65.527512026184, 65.934005737305
+hints/slow, , NicoEnhanced0.1.0.mp3, 66.484057327404, 66.782005310059
+hints/care, , NicoEnhanced0.1.0.mp3, 67.41564927294, 67.648002624512
+hints/short, , NicoEnhanced0.1.0.mp3, 68.222474440056, 68.620002746582
+hints/long, , NicoEnhanced0.1.0.mp3, 69.179019741276, 69.494003295898
+hints/very long, , NicoEnhanced0.1.0.mp3, 70.143882827724, 70.626007080078
+hints/very very long, , NicoEnhanced0.1.0.mp3, 71.083792558488, 71.890007019043
+hints/tightens, , NicoEnhanced0.1.0.mp3, 72.456227121108, 72.971000671387
+hints/open, , NicoEnhanced0.1.0.mp3, 73.429407992784, 73.910003662109
+hints/over, , NicoEnhanced0.1.0.mp3, 74.519037857652, 74.95100402832
+hints/line, , NicoEnhanced0.1.0.mp3, 75.60866772252, 75.973007202148
+hints/tidy, , NicoEnhanced0.1.0.mp3, 76.540259668056, 76.98900604248
+hints/ruts, , NicoEnhanced0.1.0.mp3, 77.463533828364, 77.994003295898
+hints/keep in, , NicoEnhanced0.1.0.mp3, 78.511574767092, 78.977005004883
+hints/keep out, , NicoEnhanced0.1.0.mp3, 79.542980135364, 79.982002258301
+hints/keep left, , NicoEnhanced0.1.0.mp3, 80.615974429776, 81.090003967285
+hints/keep right, , NicoEnhanced0.1.0.mp3, 81.572519730996, 82.004005432129
+hints/keep middle, , NicoEnhanced0.1.0.mp3, 82.578971743584, 83.169006347656
+hints/into, , NicoEnhanced0.1.0.mp3, 83.685237178908, 84.041000366211
+hints/and immediate, , NicoEnhanced0.1.0.mp3, 84.708324761952, 85.331001281738
+hints/tightens into, , NicoEnhanced0.1.0.mp3, 85.939356975696, 86.603004455566
+hints/opens and tightens into, , NicoEnhanced0.1.0.mp3, 87.394969390596, 88.674003601074
+hints/continues, , NicoEnhanced0.1.0.mp3, 89.116750932792, 89.831001281738
+hints/bad camber, , NicoEnhanced0.1.0.mp3, 90.306194220396, 91.071006774902
+hints/deceptive, , NicoEnhanced0.1.0.mp3, 91.445730796632, 92.169006347656
+hints/downhill, , NicoEnhanced0.1.0.mp3, 92.651809654692, 93.26700592041
+hints/unseen, , NicoEnhanced0.1.0.mp3, 93.724803949104, 94.381004333496
+hints/early, , NicoEnhanced0.1.0.mp3, 94.922565021936, 95.453002929688
+hints/late, , NicoEnhanced0.1.0.mp3, 96.078737168628, 96.535003662109
+hints/maybe, , NicoEnhanced0.1.0.mp3, 97.035282469848, 97.591003417969
+miscellaneous/big jump, , NicoEnhanced0.1.0.mp3, 98.549119381344, 99.122001647949
+miscellaneous/jump, , NicoEnhanced0.1.0.mp3, 99.672020387124, 100.03800201416
+miscellaneous/overcrest, , NicoEnhanced0.1.0.mp3, 100.62024790312, 101.06100463867
+miscellaneous/bumps, , NicoEnhanced0.1.0.mp3, 101.70155998276, 102.16700744629
+miscellaneous/narrows, , NicoEnhanced0.1.0.mp3, 102.71632978057, 103.28100585938
+miscellaneous/over bridge, , NicoEnhanced0.1.0.mp3, 103.83091300112, 104.34600830078
+miscellaneous/closed chicane right entry, , NicoEnhanced0.1.0.mp3, 104.72923380575, 106.21800231934
+miscellaneous/closed chicane left entry, , NicoEnhanced0.1.0.mp3, 106.71718447524, 108.26300811768
+miscellaneous/chicane right entry, , NicoEnhanced0.1.0.mp3, 108.65522843336, 110.00200653076
+miscellaneous/chicane left entry, , NicoEnhanced0.1.0.mp3, 110.48514118352, 111.88200378418
+miscellaneous/fast chicane right entry, , NicoEnhanced0.1.0.mp3, 112.37327843028, 113.81200408936
+miscellaneous/fast chicane left entry, , NicoEnhanced0.1.0.mp3, 114.31964017363, 115.84000396729
+miscellaneous/long chicane right entry, , NicoEnhanced0.1.0.mp3, 116.41572205109, 117.98700714111
+miscellaneous/long chicane left entry, , NicoEnhanced0.1.0.mp3, 118.63657070696, 119.97500610352
+miscellaneous/water splash, , NicoEnhanced0.1.0.mp3, 120.50807238326, 121.33100891113
+miscellaneous/dip, , NicoEnhanced0.1.0.mp3, 121.63929117427, 122.04600524902
+miscellaneous/break, , NicoEnhanced0.1.0.mp3, 122.67901432777, 123.16900634766
+miscellaneous/obstacle outside, , NicoEnhanced0.1.0.mp3, 123.75200862218, 124.78200531006
+miscellaneous/obstacle inside, , NicoEnhanced0.1.0.mp3, 125.14107875526, 126.1130065918
+miscellaneous/caution, , NicoEnhanced0.1.0.mp3, 126.68818680767, 127.23700714111
+miscellaneous/double caution, , NicoEnhanced0.1.0.mp3, 127.68632103503, 128.75900268555
+miscellaneous/triple caution, , NicoEnhanced0.1.0.mp3, 129.24174687266, 130.38101196289
+on/tarmac, , NicoEnhanced0.1.0.mp3, 131.03007069668, 131.81100463867
+on/gravel, , NicoEnhanced0.1.0.mp3, 132.11138277632, 132.68501281738
+on/sand, , NicoEnhanced0.1.0.mp3, 133.11783478891, 133.66500854492
+on/asphalt, , NicoEnhanced0.1.0.mp3, 134.14092237196, 134.76400756836
+on/mud, , NicoEnhanced0.1.0.mp3, 135.13905659932, 135.62901306152
+on/rough, , NicoEnhanced0.1.0.mp3, 136.10391968576, 136.71101379395
+on/slippery, , NicoEnhanced0.1.0.mp3, 137.0937361279, 137.75900268555
+extras/finish, , NicoEnhanced0.1.0.mp3, 138.30813277118, 139.05500793457
+extras/get ready, , NicoEnhanced0.1.0.mp3, 139.33122035423, 140.00401306152
+extras/three, , NicoEnhanced0.1.0.mp3, 140.35430793727, 140.96101379395
+extras/two, , NicoEnhanced0.1.0.mp3, 141.31917102372, 141.97601318359
+extras/one, , NicoEnhanced0.1.0.mp3, 142.36721196245, 142.93099975586
+extras/go, , NicoEnhanced0.1.0.mp3, 143.34039283412, 144.03900146484
